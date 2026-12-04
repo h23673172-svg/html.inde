@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#190d16">
+<title>Happy Birthday, Happy!</title>
+<style>
+:root{--pink:#ff75ae;--rose:#ffb4d0;--gold:#f7d58a;--dark:#120a12}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--dark);color:#fff7fb;font-family:Georgia,serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 15% 15%,#5d1b4055,transparent 32%),radial-gradient(circle at 85% 65%,#8d3d5a33,transparent 35%),linear-gradient(145deg,#170c18,#09070c)}
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:15px 7%;background:#100912df;backdrop-filter:blur(14px);border-bottom:1px solid #e9b96a55}
+.logo{font-size:25px;color:var(--gold);font-style:italic}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#ffe8f1;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--pink)}
+.hero{min-height:86vh;display:grid;place-items:center;text-align:center;padding:75px 20px;position:relative;overflow:hidden}
+.hero-inner{max-width:850px}
+.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif}
+h1{font-size:clamp(54px,11vw,105px);line-height:.98;margin:22px 0;color:var(--gold);text-shadow:0 0 28px #f2a7ca55}
+h1 span{display:block;color:#ff9bc4;font-style:italic;font-size:.55em;margin-top:15px}
+.lead{font-size:clamp(17px,3vw,22px);color:#f5dce7;line-height:1.7}
+.btn{display:inline-block;border:1px solid var(--gold);background:linear-gradient(120deg,#ff9bc4,#e84f91);color:#260e1b;text-decoration:none;padding:14px 25px;border-radius:40px;font-weight:bold;box-shadow:0 0 25px #ff75ae55;margin-top:20px;cursor:pointer}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+section{padding:65px 20px;scroll-margin-top:75px}
+.wrap{max-width:1050px;margin:auto}
+.heading{text-align:center;color:var(--gold);font-size:clamp(30px,6vw,48px);font-style:italic;margin:0 0 28px}
+.card{background:linear-gradient(145deg,#291522ee,#160d18ee);border:1px solid #e8bd7855;border-radius:22px;padding:clamp(24px,5vw,45px);box-shadow:0 18px 55px #0007;text-align:center}
+.card p{font-size:18px;line-height:1.9;color:#f7e7ed}
+.highlight{color:var(--gold)}
+.giftbox{font-size:88px;display:block;margin:15px auto;cursor:pointer;filter:drop-shadow(0 0 18px #ff8bb7)}
+.hidden{display:none}
+#surprise{margin-top:22px;border-top:1px solid #e8bd7855;padding-top:20px}
+.cake{font-size:82px;margin:12px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tile{min-height:145px;border:1px solid #e8bd7866;border-radius:16px;display:grid;place-items:center;text-align:center;padding:15px;background:linear-gradient(135deg,#54223e,#20101e);font-size:38px}
+.tile small{display:block;font-size:14px;color:#ffe3ef;margin-top:8px}
+footer{text-align:center;padding:35px 15px;border-top:1px solid #e8bd7855;color:#eacbd9}
+.spark{position:fixed;top:-25px;z-index:20;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:620px){header{padding:13px 5%;display:block;text-align:center}nav{justify-content:center;margin-top:12px;gap:14px}.gallery{grid-template-columns:1fr 1fr}.hero{min-height:78vh}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">✦ Happy ✦</div>
+  <nav><a href="#home">Home</a><a href="#wishes">Wishes</a><a href="#surprise-section">Surprise</a><a href="#gallery">Memories</a></nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="eyebrow">A beautiful day • A beautiful soul</div>
+    <h1>Happy Birthday<span>Happy ♡</span></h1>
+    <p class="lead">Today the world celebrates you. May your day sparkle with love, laughter and unforgettable moments.</p>
+    <a class="btn" href="#wishes">Open your birthday wishes ✨</a>
+  </div>
+</section>
+
+<section id="wishes">
+  <div class="wrap">
+    <h2 class="heading">A Note From The Heart</h2>
+    <div class="card">
+      <p>Dear <span class="highlight">Happy</span>,</p>
+      <p>Wishing you a birthday filled with endless happiness, good health, success and beautiful memories. May every new day bring you closer to your dreams. Keep smiling, keep shining and never stop being the wonderful person you are.</p>
+      <p class="highlight">You are loved more than words can say. ❤️</p>
+      <p>With lots of love, always.</p>
+    </div>
+  </div>
+</section>
+
+<section id="surprise-section">
+  <div class="wrap">
+    <h2 class="heading">A Little Surprise For You</h2>
+    <div class="card">
+      <p>There is a special birthday surprise waiting inside this gift.</p>
+      <button class="giftbox" onclick="openGift()" aria-label="Open birthday gift">🎁</button>
+      <button class="btn" onclick="openGift()">Open Your Gift 💗</button>
+      <div id="surprise" class="hidden">
+        <h2 class="heading">Surprise! 🎉</h2>
+        <p>May your wishes take flight, your heart stay light, and your year be full of wonderful adventures. Happy Birthday, Happy! 💖</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2 class="heading">Little Birthday Moments</h2>
+    <div class="gallery">
+      <div class="tile">🌹<small>Love & smiles</small></div>
+      <div class="tile">✨<small>Shining moments</small></div>
+      <div class="tile">🎀<small>Sweet memories</small></div>
+      <div class="tile">💝<small>Made with love</small></div>
+      <div class="tile">🥂<small>Cheers to you</small></div>
+      <div class="tile">🎂<small>Your special day</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="heading">Make A Wish</h2>
+    <div class="card">
+      <div class="cake">🎂</div>
+      <p>Close your eyes, make a wish and let the magic begin.</p>
+      <button class="btn" onclick="celebrate()">Celebrate! 🎉</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>Made with love for <span class="highlight">Happy</span> · Happy Birthday! 💗</footer>
+
+<script>
+function openGift(){
+  document.getElementById('surprise').classList.remove('hidden');
+  celebrate();
+  document.getElementById('surprise').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function celebrate(){
+  const symbols=['✨','💗','🌸','⭐','🎉','💛'];
+  for(let i=0;i<55;i++){
+    const el=document.createElement('span');
+    el.className='spark';
+    el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    el.style.left=Math.random()*100+'vw';
+    el.style.animationDuration=(2.5+Math.random()*3)+'s';
+    el.style.fontSize=(16+Math.random()*18)+'px';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),6000);
+  }
+}
+</script>
+</body>
+</html>
